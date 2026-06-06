@@ -1,0 +1,35 @@
+<!DOCTYPE html><!--Para o computador  entender que é um arquivo tipo html-->
+    <html lang="pt-br"><!--Para dizer qual a língua-->
+        <head><!--É a cabeça da página, dá informações expecíficas para o navegador-->
+            <meta charset="UTF-8"><!--Mostra que é o padrão de teclados e caracter BR-->
+            <title>Minha Calculadora</title>
+            <link rel="stylesheet" href="style.css"><!--Mostra que vai ser linkado com o documento .css-->
+        </head>
+        <body><!--Corpo da página, onde vai ralmente acontecer tudo-->
+          <div class="calculadora"><!--É a divisão mãe-->
+            <input type="text" id="visor" disabled><!--TYPE armazen texto, ID indentificador, DISABLED o user não pode colocar info-->
+                <div class="botoes"><!--ONCLICK puxa a função que está nos ('')-->
+                    <button onclick="limparVisor()">C</button>
+                    <button onclick="adicionarNoVisor('/')">/</button>
+                    <button onclick="adicionarNoVisor('*')">*</button>
+                    <button onclick="adicionarNoVisor('-')">-</button>
+
+                    <button onclick="adicionarNoVisor('7')">7</buton>
+                    <button onclick="adicionarNoVisor('8')">8</buton>
+                    <button onclick="adicionarNoVisor('9')">9</buton>
+                    <button onclick="adicionarNoVisor('+')">+</buton>
+
+                    <button onclick="adicionarNoVisor('4')">4</buton>
+                    <button onclick="adicionarNoVisor('5')">5</buton>
+                    <button onclick="adicionarNoVisor('6')">6</buton>
+                    <button onclick="calcular('')">=</buton>
+
+                    <button onclick="adicionarNoVisor('1')">1</buton>
+                    <button onclick="adicionarNoVisor('2')">2</butom>
+                    <button onclick="adicionarNoVisor('3')">3</butom>
+                    <button onclick="adicionarNoVisor('0')">0</butom>
+                </div>
+          </div>
+          <script src="script.js"></script><!--Conectar com o JS -->
+        </body>
+    </html>
